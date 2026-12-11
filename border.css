@@ -1,0 +1,24 @@
+body{
+    background-color:bisque;
+}
+.hf1{
+    border-width:3px;
+    border-style:solid;
+    border-color:hsl(193, 100%, 50%);
+    border-radius:20px;
+    text-align: center;
+   
+}
+.hf2{
+    border:5px,groove;
+    text-align: left;
+border-top-color: aquamarine;
+border-bottom-color: rgb(15, 247, 100);
+border-left-color: blue;
+border-right-color:burlywood;
+border-top-left-radius:20px;
+border-top-right-radius:20px;
+border-bottom-left-radius:20px;
+border-bottom-right-radius: 20px;
+
+}
