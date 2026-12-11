@@ -1,0 +1,35 @@
+@font-face {
+    font-family:BitcountGridDouble_Roman-Medium;
+    src: url(Bitcount_Grid_Double,Timmana/Bitcount_Grid_Double/static/BitcountGridDouble_Roman-Medium.ttf);
+}
+@font-face {
+    font-family:BitcountGridDouble_Cursive-Light;
+    src: url(Bitcount_Grid_Double,Timmana/Bitcount_Grid_Double/static/BitcountGridDouble_Cursive-Light.ttf);
+}
+@font-face {
+    font-family:Timmana-Regular ;
+    src: url(Bitcount_Grid_Double,Timmana/Timmana/Timmana-Regular.ttf);
+}
+body{
+    background-color:red;
+}
+.hf1{
+font-family:BitcountGridDouble_Roman-Medium;
+font-weight: bolder;
+color:blue;
+background-color: black;
+    
+}
+#hf2{
+    font-family:BitcountGridDouble_Cursive-Light;
+font-weight: bolder;
+color:red;
+background-color: black;
+    
+}
+.hf3{
+    font-family:Timmana-Regular;
+font-weight: bolder;
+color:rgb(0, 255, 30);
+background-color: black;
+}

@@ -1,0 +1,42 @@
+   
+         body {
+            background-color: rgb(194, 61, 61);
+            
+         }
+         h1{
+            background-color: red;
+            color: black;
+         }
+         p{
+            background-color: greenyellow;
+            color:darkblue;
+         }
+         #p1{
+            background-color:rgb(0, 139, 39);
+            color:white;
+            font-size: larger;
+         }
+         #p2{
+            background-color:palevioletred;
+            color:rgb(0, 0, 0);
+            font-size: larger;
+            font-weight:bolder;
+            cursor: all-scroll;
+         }
+         .c1{
+ background-color:darkblue;
+            color:white;
+            font-size: larger;
+         }
+         .c2{
+             background-color:palevioletred;
+            color:rgb(0, 0, 0);
+            font-size: larger;
+            font-weight:bolder;
+            cursor: all-scroll;
+         }
+         #m3{
+            background-color: greenyellow;
+            color:darkblue;
+         }
+        
