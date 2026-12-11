@@ -1,0 +1,119 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+</head>
+<body>
+
+<form action="/register" method="POST"
+      enctype="multipart/form-data">
+
+    <h2>Registration Form</h2>
+
+    <!-- Username -->
+    <label for="username">Username:</label>
+    <input type="text" id="username" name="username"
+           required minlength="6" maxlength="15"
+           placeholder="Enter username">
+    <br><br>
+
+    <!-- Password -->
+    <label for="password">Password:</label>
+    <input type="password" id="password" name="password"
+           required minlength="8" maxlength="20"
+           placeholder="Enter password">
+    <br><br>
+
+    <!-- Email -->
+    <label for="email">Email:</label>
+    <input type="email" id="email" name="email"
+           required placeholder="Enter email"
+           maxlength="100">
+    <br><br>
+
+    <!-- Phone -->
+    <label for="phone">Phone Number:</label>
+    <input type="tel" id="phone" name="phone"
+           required pattern="[0-9]{10}"
+           minlength="10" maxlength="10"
+           placeholder="9876543210">
+    <br><br>
+
+    <!-- Date of Birth -->
+    <label for="dob">Date of Birth:</label>
+    <input type="date" id="dob" name="dob"
+           required min="1900-01-01"
+           max="2026-12-31">
+    <br><br>
+
+    <!-- Gender -->
+    <label>Gender:</label>
+    <input type="radio" id="male" name="gender" value="Male" required>
+    <label for="male">Male</label>
+
+    <input type="radio" id="female" name="gender" value="Female">
+    <label for="female">Female</label>
+
+    <input type="radio" id="other" name="gender" value="Other">
+    <label for="other">Other</label>
+    <br><br>
+
+    <!-- Age -->
+    <label for="age">Age:</label>
+    <input type="number" id="age" name="age"
+           required min="1" max="120">
+    <br><br>
+
+    <!-- Title -->
+    <label>Title:</label>
+    <input type="radio" id="mr" name="title" value="Mr">
+    <label for="mr">Mr</label>
+
+    <input type="radio" id="mrs" name="title" value="Mrs">
+    <label for="mrs">Mrs</label>
+
+    <input type="radio" id="dr" name="title" value="Dr">
+    <label for="dr">Dr</label>
+    <br><br>
+
+    <!-- Payment -->
+    <label for="payment">Payment:</label>
+    <select id="payment" name="payment" required>
+        <option value="">Select payment</option>
+        <option value="Visa">Visa</option>
+        <option value="Credit Card">Credit Card</option>
+        <option value="UPI">UPI</option>
+        <option value="Net Banking">Net Banking</option>
+    </select>
+    <br><br>
+
+    <!-- Buying Product -->
+    <input type="checkbox" id="buying"
+           name="buying" value="Yes" required>
+    <label for="buying">Buying Product</label>
+    <br><br>
+
+    <!-- Comments -->
+    <label for="comments">Comments:</label>
+    <textarea id="comments" name="comments"
+              rows="3" cols="30"
+              placeholder="Enter comments"></textarea>
+    <br><br>
+
+    <!-- File Upload -->
+    <label for="file">File Upload:</label>
+    <input type="file" id="file" name="file"
+           accept=".png,.jpeg,.jpg,.pdf,.doc,.docx,.zip">
+    <br><br>
+
+    <!-- Buttons -->
+     <pre>
+    <input type="submit" value="Register">      <input type="reset" value="Reset">
+</pre>
+</form>
+
+</body>
+</html>
