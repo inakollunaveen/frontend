@@ -1,0 +1,70 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+#container ~p{
+    border:3px solid red;
+    background-color: blanchedalmond;
+}
+#container >p{
+    border:3px solid rgb(0, 255, 191);
+    background-color: blanchedalmond;
+}
+#container p{
+    border:3px solid rgb(234, 255, 0);
+    background-color: blanchedalmond;
+}
+#container +p{
+    border:3px solid rgb(255, 0, 195);
+    background-color: blanchedalmond;
+}
+
+    </style>
+</head>
+<body>
+    
+
+<!-- CSS COMBINATORS - QUICK REVISION -->
+<div id="container">
+<h1>CSS Combinators</h1>
+
+<p>CSS combinators select elements based on relationships.</p>
+<div>
+
+<h2>1. Descendant Combinator (Space)</h2>
+<p>div p { } - Selects all descendants at any level.</p>
+
+<h2>2. Child Combinator (>)</h2>
+<p>div > p { } - Selects only direct children.</p>
+
+<h2>3. Adjacent Sibling (+)</h2>
+<p>h1 + p { } - Selects only the immediate next sibling.</p>
+
+<h2>4. General Sibling (~)</h2>
+<p>h1 ~ p { } - Selects all following siblings.</p>
+
+<h2>Interview Difference</h2>
+<p>div p = All descendant paragraphs.</p>
+<p>div > p = Only direct child paragraphs.</p>
+</div>
+</div>
+<p>
+    hello
+</p>
+<p>
+    hey
+</p>
+<h2>Easy Memory Trick</h2>
+<ul>
+    <li>Space = All descendants</li>
+    <li>> = Direct child</li>
+    <li>+ = Next sibling only</li>
+    <li>~ = All following siblings</li>
+</ul>
+
+</body>
+</html>

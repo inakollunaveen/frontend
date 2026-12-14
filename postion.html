@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .hf2{
+            background-color: rgb(255, 176, 127);
+            height:fit-content;
+            width:60%;
+            position:relative;
+            top:50px;
+            
+        }
+        .hf1{
+            background-color: rgb(224, 216, 216);
+            position: absolute;
+            top:50px;
+            left:5px;
+            width:fit-content;
+        }
+         #hf3
+         {
+            background-color: rgb(136, 255, 127);
+            height: fit-content;
+            width: fit-content;
+            position:fixed;
+            top:400px;
+            
+        }
+         #hf4
+         {
+            background-color: rgb(136, 255, 127);
+            position:sticky;
+            top:30px;
+        }
+        
+    </style>
+</head>
+<body>
+    
+<div class="hf2">
+<div class="hf1">
+<h2>Difference Between margin-top and top</h2>
+
+<h3>1. margin-top</h3>
+<p>
+    margin-top creates external space above an element
+    and pushes the element downward in the normal
+    document flow. It also affects surrounding elements.
+</p>
+</div>
+</div>
+<div id="hf3">
+<h3>2. top</h3>
+<p>
+    The top property moves a positioned element
+    vertically from its original position.
+    It does not change the original layout space.
+    It requires position: relative, absolute, fixed
+    or sticky.
+</p>
+</div>
+<div id="hf4">
+<h3>Key Difference</h3>
+<p>
+    margin-top changes the layout spacing,
+    whereas top changes the visual position
+    of a positioned element.
+</p>
+</div>
+</body>
+</html>
+
+
