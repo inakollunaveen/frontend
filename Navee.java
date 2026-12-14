@@ -14,7 +14,7 @@ class Student extends Person{
         this.rollNumber=rollNumber;
         System.out.println("Name: "+name+"\nAge: "+age+"\nRoll Number: "+rollNumber);
     }}
-public class Naveen{
+public class Navee{
 
     public static void main(String args[]){
         Student sc=new Student();
