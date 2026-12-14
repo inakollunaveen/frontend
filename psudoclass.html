@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+    a:link{
+    background-color: beige;
+    color:red;
+}
+a:visited{
+    background-color: rgb(43, 226, 226);
+    color:black;
+
+}
+#hf2:hover{
+    background-color: rgb(11, 213, 31);
+    color:rgb(13, 0, 128);
+
+}
+a:active{
+    background-color: brown;
+    color:chartreuse;
+    font-size: larger;
+}
+#hf3:not(:hover){
+    background-color: blueviolet;
+}
+li:focus-visible{
+    background-color: blue;
+}
+li:first-child{
+    background-color: brown;
+    font-size: larger;
+}
+li:last-child{
+    background-color: bisque;
+    font-size: larger;
+}
+li:nth-child(2){
+    background-color: blueviolet;
+    font-size: larger;
+}
+#hf4 input:focus{
+    background-color: rgb(235, 135, 12);
+    border: 3px solid red;
+    padding:10px;
+    cursor: pointer;
+
+
+}
+
+        </style>
+</head>
+<body>
+    <a  id="hf2" href="https://www.google.com">Google</a>
+    <h1>hello</h1>
+    <div id="hf3">
+        <h1>hello</h1><ul>
+        <li>hello</li>
+        <li>hey</li>
+        <li>how are you</li>
+    </ul>
+    </div>
+    <div id="hf4">
+        <form>
+    <label for="username">username:</label>
+    <input type="text" id="username" placeholder="naveen" required minlength="6" maxlength="30">
+    
+    <br> <input type="submit"> <input type="reset">
+    </form>
+</div>
+</body>
+
+</html>

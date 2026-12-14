@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+      h2::first-letter{
+        background-color: rgb(250, 215, 215);
+        color: rgb(255, 185, 127);
+      }
+      #m::selection{
+        background-color: black;
+        color: rgb(0, 255, 21);
+      }
+      #f li::before{
+content:""
+      }
+      .ba::after{
+        content:"🍌";
+      }
+      .o::after{
+        content:"🍊";
+      }
+      .a::after{
+        content:"🍎";
+      }
+      #f li::marker{
+        color: bisque;
+        font-size: larger;
+        content:"✔️"
+        
+      }
+      
+    </style>
+</head>
+<body>
+    <h2 >Fruit</h2>
+   
+    <ul id="f">
+        <li  class="ba" >Banana</li>
+          <li  class="o">orange</li>
+            <li  class="a">Apple</li>
+
+        
+    </ul>
+ 
+    <p id="m">Lorem ipsum dolor sit amet consectetur adipisicing elit. 
+        <br>Laboriosam mollitia ut nihil distinctio temporibus commodi voluptatum autem libero saepe, corporis repudiandae eligendi voluptatibus et natus dolores aperiam at pariatur modi!</p>
+</body>
+</html>
