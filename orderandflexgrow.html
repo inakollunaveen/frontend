@@ -1,0 +1,76 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flex Order and Grow</title>
+
+    <style>
+        body {
+            background-color: bisque;
+        }
+
+        .container {
+            display: flex;
+            width: 700px;
+            height: 150px;
+            border: 3px solid black;
+            gap: 5px;
+        }
+
+        .box {
+            background-color: lightblue;
+            border: 2px solid blue;
+            padding: 20px;
+            text-align: center;
+        }
+
+        /* ORDER */
+
+        .box1 {
+            order: 2;
+            flex-grow: 0;
+        }
+
+        .box2 {
+            order: 3;
+            flex-grow: 1;
+        }
+
+        .box3 {
+            order: 1;
+            flex-grow: 2;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h2>CSS Flexbox: Order and Flex Grow</h2>
+
+    <div class="container">
+
+        <div class="box box1">
+            Box 1<br>
+            Order: 2<br>
+            Grow: 1
+        </div>
+
+        <div class="box box2">
+            Box 2<br>
+            Order: 3<br>
+            Grow: 2
+        </div>
+
+        <div class="box box3">
+            Box 3<br>
+            Order: 1<br>
+            Grow: 3
+        </div>
+
+    </div>
+
+</body>
+</html>

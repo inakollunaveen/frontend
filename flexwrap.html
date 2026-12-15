@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+    body{
+        background-color: bisque;
+    }
+.container {
+    background-color: beige;
+    display: flex;
+    flex-wrap:wrap-reverse;
+    flex-wrap: nowrap;
+    flex-wrap: wrap;
+    border: 3px solid black;
+    width: 350px;
+    gap: 10px;
+}
+pre{
+    font-size: larger;
+}
+
+.box {
+    background-color: lightblue;
+    border: 2px solid blue;
+    width: 70px;
+    padding: 15px;
+    text-align: center;
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+    <div class="box">Box 1</div>
+    <div class="box">Box 2</div>
+    <div class="box">Box 3</div>
+    <div class="box">Box 4</div>
+    <div class="box">Box 5</div>
+    <div class="box">Box 6</div>
+</div>
+
+<pre>
+    flex-wrap: wrap-reverse reverses the direction in which additional rows are placed along the cross-axis. It does not reverse the order of the boxes themselves.
+
+For flex-direction: row:
+- wrap → First row at the top, next row below.
+- wrap-reverse → First row at the bottom, next row above.
+
+
+Now change just one CSS property
+1. With flex-wrap: wrap:
+- Boxes can move to the next line.
+- They use multiple rows when needed.
+2. With flex-wrap: nowrap:
+- Boxes try to stay on one line.
+- They may overflow the container.
+3. With flex-wrap: wrap-reverse:
+
+- Extra rows appear in the reverse cross-axis direction.
+Remember
+flex-wrap is useful for responsive layouts, such as product cards, navigation items, and image galleries.
+</pre>
+
+</body>
+</html>

@@ -1,0 +1,86 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Align Self</title>
+
+    <style>
+        body {
+            background-color: bisque;
+        }
+        pre{
+            text-align: center;
+            color: rgb(191, 127, 255);
+            font-size: larger;
+        }
+
+        .navgationbar {
+            background-color: rgb(127, 255, 182);
+            height: 250px;
+            width: 700px;
+
+            display: flex;
+            flex-wrap: wrap;
+            align-items: flex-start;
+            gap: 10px;
+        }
+
+        .navgationbar a {
+            padding: 15px;
+            text-decoration: none;
+            color: brown;
+            font-size: larger;
+            background-color: white;
+        }
+
+        /* Individual alignment */
+
+        .navgationbar a:nth-child(1) {
+            align-self: flex-start;
+        }
+
+        .navgationbar a:nth-child(2) {
+            align-self: flex-end;
+        }
+
+        .navgationbar a:nth-child(3) {
+            align-self: center;
+        }
+
+        .navgationbar a:nth-child(4) {
+            align-self: baseline;
+        }
+
+        .navgationbar a:nth-child(5) {
+            align-self: stretch;
+        }
+
+        .navgationbar a:nth-child(6) {
+            align-self: auto;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h2>CSS align-self Example</h2>
+
+    <div class="navgationbar">
+        <a href="#">flex-start</a>
+        <a href="#">flex-end</a>
+        <a href="#">center</a>
+        <a href="#">baseline</a>
+        <a href="#">stretch</a>
+        <a href="#">auto</a>
+    </div>
+<pre>
+    aligin self use psudeo element nthchild 
+    nth-child() is a CSS pseudo-class used to select an element based on its position among its siblings.
+
+Remember: nth-child() selects the element; align-self decides its individual alignment.
+</pre>
+</body>
+</html>
